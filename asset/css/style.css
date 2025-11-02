@@ -1,0 +1,89 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 0;
+  width: 100%;
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+h1, h3 {
+  text-align: center;
+  color: #333;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  justify-content: center;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #8335dd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #581a9e;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+}
+
+.completada {
+  color: gray;
+}
+
+span.id {
+  font-weight: bold;
+  color: #555;
+  margin-right: 12px;
+}
+
+
+#listaTareas, #tareasCompletadas {
+  margin: 0 auto;
+}
+
+input[type="checkbox"]:checked {
+  accent-color: #581a9e;
+}
